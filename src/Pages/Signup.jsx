@@ -2,7 +2,7 @@ import React from 'react'
 import dp from "../assets/dp.webp"
 function Signup() {
   return (
-    <div className='w-full h-[100vh]  justify-center flex bg-black items-center'>
+    <div className='w-full h-[100%]  justify-center flex bg-black items-center'>
      <div className='w-[90%] max-w-[500px] h-[600px] bg-amber-200 flex-col flex justify-center items-center gap-[20px]'>
   <h1 className='text-black text-3xl font-bold'>Sign up</h1>
   <div className='w-[100px] h-[100px] rounded-full bg-white overflow-hidden  relative border-2 border-white '>
@@ -19,7 +19,7 @@ function Signup() {
     <input type='text' placeholder='E-mail' className='w-[90%] h-[50px] pl-[20px] bg-white outline-none border-none rounded-lg px-[10px] py-[5px]'/>
     <input type='text' placeholder='Password' className='w-[90%] h-[50px] pl-[20px] bg-white outline-none border-none rounded-lg px-[10px] py-[5px]'/>
   </form>
-  <button className='text-gray-500 bg-white w-[30%] h-[50px] rounded-3xl'>Signup</button>
+  <button className='text-gray-500 bg-white w-[30%] h-[50px] rounded-3xl cursor-pointer'>Signup</button>
      </div>
      
     </div>
