@@ -1,8 +1,10 @@
 import React, { useContext, useState } from 'react'
 import { dataContext } from '../context/userContext'
 import axios from "axios"
+import { useNavigate } from 'react-router-dom'
 function Signup() {
   let {serverUrl}=useContext(dataContext)
+  let navigate=useNavigate()
   let [Email,setEmail]=useState(null)
   let [Password,setPassword]=useState(null)
 const handleLogin= async (e)=>{
@@ -15,8 +17,8 @@ try {
   console.log(data);
   
 } catch (error) {
-  console.log(error.response?.data);
-  
+  //console.log(error.response?.data);
+  alert(error.response.data.message)
 }
 }
   return (
@@ -29,6 +31,7 @@ try {
     <input type='text' placeholder='E-mail' className='w-[90%] h-[50px] px-[20px] bg-white outline-none border-none rounded-lg 'value={Email} onChange={(e)=>setEmail(e.target.value)}/>
     <input type='text' placeholder='Password' className='w-[90%] h-[50px] px-[20px] bg-white outline-none border-none rounded-lg 'value={Password} onChange={(e)=>setPassword(e.target.value)}/>
      <button className='text-gray-500 bg-white w-[30%] h-[50px] rounded-3xl cursor-pointer'>Login</button>
+      <p className='text-black cursor-pointer  hover:bg-amber-200' onClick={()=>navigate("/signup") }>Want to create new account? <span className='text-[#56c7f8]'>Signup</span></p>
   </form>
   
      </div>
